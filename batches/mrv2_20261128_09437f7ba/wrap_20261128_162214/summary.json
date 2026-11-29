@@ -1,0 +1,388 @@
+{
+  "head": "09437f7baed77f3374cfe7086514f8c9adfce1ac",
+  "exclusivity_declared": false,
+  "perf_seed": "omitted",
+  "perf": [
+    {
+      "mode": "wav",
+      "concurrency": 1,
+      "failures": 0,
+      "wall": 59.90388303808868,
+      "peak_mib": 12608.0,
+      "rtf": {
+        "mean": 0.3958903236972263,
+        "p50": 0.3875578387697869,
+        "p95": 0.4372623318245571,
+        "p99": 0.4450445593651442
+      },
+      "first_ms": {
+        "mean": 1870.94420514768,
+        "p50": 1793.6339927837253,
+        "p95": 2755.9728030115366,
+        "p99": 3527.171189412476
+      },
+      "playable_ms": {
+        "mean": 1871.2612853269093,
+        "p50": 1793.858015909791,
+        "p95": 2756.3015283085406,
+        "p99": 3527.69929746166
+      },
+      "audio_s_per_s": 2.526269177527458,
+      "req_per_s": 0.5341890771864228
+    },
+    {
+      "mode": "wav",
+      "concurrency": 16,
+      "failures": 0,
+      "wall": 15.236122943460941,
+      "peak_mib": 12616.0,
+      "rtf": {
+        "mean": 1.4516479162047036,
+        "p50": 1.5043620095552932,
+        "p95": 2.4871398987587576,
+        "p99": 2.590619644128431
+      },
+      "first_ms": {
+        "mean": 5884.213028009981,
+        "p50": 6671.281875111163,
+        "p95": 8251.129718031734,
+        "p99": 8325.533978492022
+      },
+      "playable_ms": {
+        "mean": 5884.5715445932,
+        "p50": 6671.623837202787,
+        "p95": 8251.509061083198,
+        "p99": 8325.933501180261
+      },
+      "audio_s_per_s": 9.048671186119332,
+      "req_per_s": 2.100271842039303
+    },
+    {
+      "mode": "wav",
+      "concurrency": 4,
+      "failures": 0,
+      "wall": 16.850753746926785,
+      "peak_mib": 12616.0,
+      "rtf": {
+        "mean": 0.4374537114871413,
+        "p50": 0.431775732696141,
+        "p95": 0.4862504867836833,
+        "p99": 0.4898566038233482
+      },
+      "first_ms": {
+        "mean": 1989.736358402297,
+        "p50": 1991.8095534667373,
+        "p95": 2835.510211996734,
+        "p99": 4000.243443585934
+      },
+      "playable_ms": {
+        "mean": 1990.0490467553027,
+        "p50": 1992.0964324846864,
+        "p95": 2835.985034238547,
+        "p99": 4000.805769097062
+      },
+      "audio_s_per_s": 8.73551428088765,
+      "req_per_s": 1.8990248436712283
+    },
+    {
+      "mode": "pcm",
+      "concurrency": 1,
+      "failures": 0,
+      "wall": 52.4613662045449,
+      "peak_mib": 12616.0,
+      "rtf": {
+        "mean": 0.3777483803305067,
+        "p50": 0.37349004219160287,
+        "p95": 0.41073361993767316,
+        "p99": 0.4195299033776053
+      },
+      "first_ms": {
+        "mean": 68.72052612015978,
+        "p50": 68.81149020045996,
+        "p95": 71.4320114813745,
+        "p99": 72.02938796952367
+      },
+      "playable_ms": {
+        "mean": 143.1646632263437,
+        "p50": 92.51301921904087,
+        "p95": 356.94318749010563,
+        "p99": 423.8057361915709
+      },
+      "audio_s_per_s": 2.655922699193115,
+      "req_per_s": 0.6099726773266483
+    },
+    {
+      "mode": "pcm",
+      "concurrency": 16,
+      "failures": 0,
+      "wall": 17.380431309342384,
+      "peak_mib": 12616.0,
+      "rtf": {
+        "mean": 1.509304459011013,
+        "p50": 1.4544177184267562,
+        "p95": 2.5464647608334556,
+        "p99": 2.8503750895053552
+      },
+      "first_ms": {
+        "mean": 4810.804782551713,
+        "p50": 5940.405863337219,
+        "p95": 7509.1166242957115,
+        "p99": 7700.179325733334
+      },
+      "playable_ms": {
+        "mean": 4930.1780252717435,
+        "p50": 6044.000141322613,
+        "p95": 7751.321594510227,
+        "p99": 7931.119286250323
+      },
+      "audio_s_per_s": 9.006297401215415,
+      "req_per_s": 1.8411510871309194
+    },
+    {
+      "mode": "pcm",
+      "concurrency": 4,
+      "failures": 0,
+      "wall": 16.703821463510394,
+      "peak_mib": 12616.0,
+      "rtf": {
+        "mean": 0.43500840424559317,
+        "p50": 0.43151965130847403,
+        "p95": 0.4616515910329626,
+        "p99": 0.47406940250109664
+      },
+      "first_ms": {
+        "mean": 119.88547019427642,
+        "p50": 115.3940400108695,
+        "p95": 141.03618282824755,
+        "p99": 142.0626138150692
+      },
+      "playable_ms": {
+        "mean": 172.16682818252593,
+        "p50": 126.60896126180887,
+        "p95": 335.95976792275906,
+        "p99": 361.0210178978742
+      },
+      "audio_s_per_s": 8.748497082093612,
+      "req_per_s": 1.915729288049696
+    }
+  ],
+  "demos": {
+    "A1.mapping": {
+      "alignment_ratio": 1.0,
+      "rows": [
+        {
+          "speaker": 1,
+          "expected_ref": 1,
+          "start": 0.0,
+          "end": 7.68,
+          "sim": [
+            0.9766893092301094,
+            0.9356146973442262,
+            0.9383968843799686,
+            0.9752702367496949
+          ],
+          "nearest": 1
+        },
+        {
+          "speaker": 2,
+          "expected_ref": 2,
+          "start": 7.68,
+          "end": 18.4,
+          "sim": [
+            0.8882055732609315,
+            0.9311513336562466,
+            0.8845035897585312,
+            0.8901726821046452
+          ],
+          "nearest": 2
+        }
+      ],
+      "note": "Nearest clone by mean-pooled WavLM cosine is a proxy, not proof of speaker identity. Unreferenced turns have no expected nearest clone."
+    },
+    "A2.mapping": {
+      "alignment_ratio": 0.975,
+      "rows": [
+        {
+          "speaker": 1,
+          "expected_ref": 1,
+          "start": 0.0,
+          "end": 11.84,
+          "sim": [
+            0.639476588188239,
+            0.6755287874392373,
+            0.6318975004424817,
+            0.6461143706697635
+          ],
+          "nearest": 2
+        },
+        {
+          "speaker": 2,
+          "expected_ref": 2,
+          "start": 11.84,
+          "end": 21.466666666666665,
+          "sim": [
+            0.8377279146394895,
+            0.8864369343231395,
+            0.8599456954090491,
+            0.8426100069225185
+          ],
+          "nearest": 2
+        }
+      ],
+      "note": "Nearest clone by mean-pooled WavLM cosine is a proxy, not proof of speaker identity. Unreferenced turns have no expected nearest clone."
+    },
+    "B.mapping": {
+      "alignment_ratio": 0.9895104895104895,
+      "rows": [
+        {
+          "speaker": 1,
+          "expected_ref": 1,
+          "start": 0.0,
+          "end": 8.64,
+          "sim": [
+            0.9744706017201675,
+            0.9241135299042591,
+            0.9315937404004762,
+            0.9700570450900274
+          ],
+          "nearest": 1
+        },
+        {
+          "speaker": 2,
+          "expected_ref": null,
+          "start": 8.64,
+          "end": 19.333333333333332,
+          "sim": [
+            0.8786547067227425,
+            0.9103872871010783,
+            0.8644284716607724,
+            0.8853179650322042
+          ],
+          "nearest": 2
+        }
+      ],
+      "note": "Nearest clone by mean-pooled WavLM cosine is a proxy, not proof of speaker identity. Unreferenced turns have no expected nearest clone."
+    },
+    "C.mapping": {
+      "alignment_ratio": 1.0,
+      "rows": [
+        {
+          "speaker": 1,
+          "expected_ref": 1,
+          "start": 0.0,
+          "end": 9.52,
+          "sim": [
+            0.9720803495577082,
+            0.937124895300512,
+            0.9366147733331003,
+            0.9705540973427288
+          ],
+          "nearest": 1
+        },
+        {
+          "speaker": 2,
+          "expected_ref": 2,
+          "start": 9.52,
+          "end": 19.88,
+          "sim": [
+            0.904436647135763,
+            0.9397261092790474,
+            0.8997023552656941,
+            0.9051533648525498
+          ],
+          "nearest": 2
+        },
+        {
+          "speaker": 3,
+          "expected_ref": 3,
+          "start": 19.88,
+          "end": 28.16,
+          "sim": [
+            0.8504059810591882,
+            0.89058517854217,
+            0.8831474870937375,
+            0.87196376052439
+          ],
+          "nearest": 2
+        },
+        {
+          "speaker": 4,
+          "expected_ref": 4,
+          "start": 28.16,
+          "end": 34.266666666666666,
+          "sim": [
+            0.8971655371586902,
+            0.8745382432805924,
+            0.8761348727299819,
+            0.9103590517257291
+          ],
+          "nearest": 4
+        }
+      ],
+      "note": "Nearest clone by mean-pooled WavLM cosine is a proxy, not proof of speaker identity. Unreferenced turns have no expected nearest clone."
+    },
+    "D.mapping": {
+      "alignment_ratio": 1.0,
+      "rows": [
+        {
+          "speaker": 3,
+          "expected_ref": 1,
+          "start": 0.0,
+          "end": 9.56,
+          "sim": [
+            0.9744126656138252,
+            0.9385155481413,
+            0.9395850551841038,
+            0.9723673944203698
+          ],
+          "nearest": 1
+        },
+        {
+          "speaker": 1,
+          "expected_ref": 2,
+          "start": 9.56,
+          "end": 20.0,
+          "sim": [
+            0.9083790538057781,
+            0.9395493264729338,
+            0.90566758727038,
+            0.9055349600484661
+          ],
+          "nearest": 2
+        },
+        {
+          "speaker": 4,
+          "expected_ref": null,
+          "start": 20.0,
+          "end": 27.8,
+          "sim": [
+            0.8755807728199919,
+            0.9092263054472742,
+            0.8894468476817669,
+            0.8676959214831212
+          ],
+          "nearest": 2
+        },
+        {
+          "speaker": 2,
+          "expected_ref": null,
+          "start": 27.8,
+          "end": 34.13333333333333,
+          "sim": [
+            0.9151997928818749,
+            0.8876549862519674,
+            0.8964815988712931,
+            0.915645554650729
+          ],
+          "nearest": 4
+        }
+      ],
+      "note": "Nearest clone by mean-pooled WavLM cosine is a proxy, not proof of speaker identity. Unreferenced turns have no expected nearest clone."
+    }
+  },
+  "invalid_media": {
+    "status": 400,
+    "body": "{\"error\":{\"message\":\"ref_audio must be a URL (http/https), base64 data URL (data:...), or file URI (file://...)\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}}"
+  },
+  "scoring": "First pass failed: ffmpeg missing. score_saved.py used resampled saved WAVs without regeneration."
+}

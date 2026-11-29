@@ -1,0 +1,32 @@
+{
+  "alignment_ratio": 0.9895104895104895,
+  "rows": [
+    {
+      "speaker": 1,
+      "expected_ref": 1,
+      "start": 0.0,
+      "end": 8.64,
+      "sim": [
+        0.9744706017201675,
+        0.9241135299042591,
+        0.9315937404004762,
+        0.9700570450900274
+      ],
+      "nearest": 1
+    },
+    {
+      "speaker": 2,
+      "expected_ref": null,
+      "start": 8.64,
+      "end": 19.333333333333332,
+      "sim": [
+        0.8786547067227425,
+        0.9103872871010783,
+        0.8644284716607724,
+        0.8853179650322042
+      ],
+      "nearest": 2
+    }
+  ],
+  "note": "Nearest clone by mean-pooled WavLM cosine is a proxy, not proof of speaker identity. Unreferenced turns have no expected nearest clone."
+}

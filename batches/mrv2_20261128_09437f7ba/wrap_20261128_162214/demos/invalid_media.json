@@ -1,0 +1,4 @@
+{
+  "status": 400,
+  "body": "{\"error\":{\"message\":\"ref_audio must be a URL (http/https), base64 data URL (data:...), or file URI (file://...)\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}}"
+}

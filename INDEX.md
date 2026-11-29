@@ -13,6 +13,7 @@ run artifacts or metrics; it is not a new test run or a full re-audit of other c
 | --- | --- | --- |
 | 2026-10-19 EN full-dataset online + HF reference (1,088 items) | [EN batch evidence](batches/en_full_20261019_180405/EVIDENCE.md) | `status=complete`, both jobs `contaminated=False` |
 | 2026-10-19 ZH full-dataset online + HF reference (2,020 items) | [ZH batch evidence](batches/zh_full_20261019_203627/EVIDENCE.md) | `status=complete`, both jobs `contaminated=False` |
+| 2026-11-28 MRv2 full-dataset (EN 1,088 + ZH 2,020), `c=1/4/16` concurrency, memory, multi-speaker demos & 2026-11-29 recipe/CI verification (`09437f7ba` / `4b406edc3`) | [MRv2 batch evidence](batches/mrv2_20261128_09437f7ba/EVIDENCE.md) | `status=sealed`, `exclusivity_declared=false` (0% foreign SM util), 0 request failures |
 
 The tested source is commit `93166c21b084d7af6bb1b8d9a8ee80d8be3c51f1` of the PR branch
 `feat/vibevoice-pr2-survey` on `github.com/YouHengfei/vllm-omni`. Both batch manifests record

@@ -1,0 +1,22 @@
+{
+  "head": "09437f7baed77f3374cfe7086514f8c9adfce1ac",
+  "license_note": "Committed test fixtures; per-recording redistribution rights not independently verified. Local evaluation only.",
+  "references": [
+    {
+      "path": "tests/assets/qwen3_tts/clone_2.wav",
+      "sha256": "480f55f41c71c3d79c2a9acc48f0bfb3c5a46222e6e9ebf3e2888e93501a6b5c"
+    },
+    {
+      "path": "tests/assets/glm_tts/jiayan_zh.wav",
+      "sha256": "92f66a5627a062838a9eaa368a68a5eb78562f7b3507c039edb0e72e5b20d334"
+    },
+    {
+      "path": "tests/assets/indextts2/ref_audio.wav",
+      "sha256": "e33e6ee0107a1dd58e1d66dd90c13df3d55a8683047cc3d7ea206dad84ed3fc8"
+    },
+    {
+      "path": "tests/assets/cosyvoice3/zero_shot_prompt.wav",
+      "sha256": "c7b31d6dbe7cc6a716dded00550db5b50940bf209e424e4ad207b12e657c8ff6"
+    }
+  ]
+}

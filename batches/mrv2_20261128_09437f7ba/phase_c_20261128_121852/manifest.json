@@ -1,0 +1,69 @@
+{
+  "head": "09437f7baed77f3374cfe7086514f8c9adfce1ac",
+  "tracked_dirty_files": 0,
+  "exclusivity_declared": false,
+  "foreign_pids": {
+    "0": 3403070,
+    "1": 3403071,
+    "2": 3403072
+  },
+  "jobs": {
+    "en": [
+      0,
+      8091,
+      1088
+    ],
+    "zh": [
+      1,
+      8092,
+      2020
+    ]
+  },
+  "workloads": [
+    "nonstreaming",
+    "streaming"
+  ],
+  "source": "5d230a7f820d35f0a299ed838f5d1002ac37702d",
+  "hashes": "inputs.sha256",
+  "monitor": "<locale>.pmon",
+  "command": "bash online_job.sh GPU PORT LOCALE ITEMS",
+  "status": "sealed",
+  "seed_note": "Identical to V1 archived script: seed=0 selects data/order; HTTP payload omits per-request seed. Model uses deploy defaults.",
+  "hf_verification": "Both archived freeze_hf.txt blobs are zero bytes. Current uv pip freeze has 72 entries. Cannot certify reuse. Both locale meta SHAs and checkpoint config SHA match.",
+  "params": {
+    "max_tokens": 2048,
+    "warmup": 3,
+    "steps": 10,
+    "cfg": 1.3,
+    "dtype": "bfloat16",
+    "sim_device": "cpu",
+    "batch": 1
+  },
+  "perf": {
+    "gpu": 2,
+    "port": 8093,
+    "concurrency": [
+      1,
+      4,
+      16
+    ],
+    "followed_by": "memory"
+  },
+  "exit_codes": {
+    "en": 0,
+    "zh": 0,
+    "perf_mem": 0
+  },
+  "outputs": {
+    "en/report.json": "3ff83affbd45b332cb6e020fe5454106546f26d2bb470220b1121166ec253699",
+    "zh/report.json": "1d8420de7914103279d6359fc1a81a3203ed58c96cf95eda28faf7c9bea88e03",
+    "perf_False_4.json": "62b5fb0edb17918d9efb0d07fc825b473dced979f7cc246224181538ff0b4d7a",
+    "perf_False_16.json": "ee3ff7579f4fe303f2e57cd9dd768c5588661f4269f9193ebb5956d6a7d43c5b",
+    "perf_True_4.json": "2d73c9dfaa5ddb37caf026f3c96d45e1eb394c8e4fa05fff8cbc45b8e45e3464",
+    "perf_True_16.json": "7e0d2ad4a05ceae4ad1421a4820a5fd8361308ae7c960c1b044b7cd1bc61b9ff",
+    "perf_True_1.json": "b4c3881d4f5176e63368cbb42645c797253f909895e0f4abce65916248b48f8a",
+    "perf_False_1.json": "1f42629c0c4abcc3471e967b6fc792c2b748423b1146e02e1887addb1df50a1a",
+    "memory.json": "9c6b93368728b4714fb65a0767dd0be2c1c0926a903ef784b743721717ff97c1"
+  },
+  "planner_disposition": "Quality and memory accepted (EN raw WER gate exception); seeded perf superseded; no foreign SM activity per Planner audit."
+}

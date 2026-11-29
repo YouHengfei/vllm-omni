@@ -1,0 +1,558 @@
+W1128 12:18:58.002000 152719 .venv-pr9105/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1128 12:18:58.003000 152719 .venv-pr9105/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1128 12:18:58.004000 152719 .venv-pr9105/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+/SharedData/youhf/omni_tts/wt/pr9105_rebase_retest/.venv-pr9105/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Pre-test device status:
+[Device Memory Monitor] Waiting for device(s) 2 to free memory, Condition: Memory usage ratio ≤ 5.0% (excl. Whisper worker)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+Device cleanup note: [Device Memory Timeout] Device(s) 2 still don't meet memory condition after 60.4 seconds
+Condition: Memory usage ratio ≤ 5.0% (excl. Whisper worker)
+Current status:
+  Device 2: 34.0GiB/79.2GiB
+Post-test device status:
+
+================================================================================
+NVIDIA GPU Information (nvidia-smi)
+================================================================================
+Sat Nov 28 12:20:57 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:1B:00.0 Off |                    0 |
+| N/A   40C    P0            102W /  300W |   34807MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA H100 80GB HBM3          On  |   00000000:29:00.0 Off |                    0 |
+| N/A   32C    P0             96W /  300W |   34807MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA H100 80GB HBM3          On  |   00000000:45:00.0 Off |                    0 |
+| N/A   34C    P0             97W /  300W |   34807MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+... (showing first 20 of 58 lines)
+
+================================================================================
+Detailed GPU Processes (nvidia-smi pmon)
+================================================================================
+# gpu         pid   type     sm    mem    enc    dec    jpg    ofa    command 
+# Idx           #    C/G      %      %      %      %      %      %    name 
+    0     152715     C      0      0      -      -      -      -    python         
+    0    3403070     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    1     152717     C      0      0      -      -      -      -    python         
+    1    3403071     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    2     152719     C      0      0      -      -      -      -    python         
+    2    3403072     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    3    3403073     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    4    3428836     C      0      0      -      -      -      -    VLLM::Worker_TP
+    5    3428837     C      0      0      -      -      -      -    VLLM::Worker_TP
+    6    3428838     C      0      0      -      -      -      -    VLLM::Worker_TP
+    7    3428839     C      0      0      -      -      -      -    VLLM::Worker_TP
+Launching OmniServer with: /SharedData/youhf/omni_tts/wt/pr9105_rebase_retest/.venv-pr9105/bin/python -m vllm_omni.entrypoints.cli.main serve /SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf --host 127.0.0.1 --port 8093 --omni --deploy-config /SharedData/youhf/omni_tts/wt/pr9105_rebase_retest/vllm_omni/deploy/vibevoice.yaml --disable-log-stats
+W1128 12:21:03.887000 154350 .venv-pr9105/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1128 12:21:03.887000 154350 .venv-pr9105/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1128 12:21:03.888000 154350 .venv-pr9105/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+/SharedData/youhf/omni_tts/wt/pr9105_rebase_retest/.venv-pr9105/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[0;36m(MainProcess pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[logo.py:52][0m        [97m█     █     █▄   ▄█[0m    [34m   ▄▀▀[38;5;208m▀▀▄ [0m[97m█▄   ▄█ █▄    █ ▀█▀ [0m
+[0;36m(MainProcess pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[logo.py:52][0m  [38;5;208m▄▄[0m [34m▄█[0m [97m█     █     █ ▀▄▀ █[0m[97m  ▄▄▄ [0m[34m █    [38;5;208m█ [0m[97m█ ▀▄▀ █ █ ▀▄  █  █  [0m
+[0;36m(MainProcess pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[logo.py:52][0m   [38;5;208m█[0m[34m▄█▀[0m [97m█     █     █     █[0m[97m      [0m[34m █    [38;5;208m█ [0m[97m█     █ █   ▀▄█  █  [0m
+[0;36m(MainProcess pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[logo.py:52][0m    [34m▀▀[0m  [97m▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀[0m      [35m  ▀▀▀▀  [0m[97m▀     ▀ ▀     ▀ ▀▀▀ [0m
+[0;36m(MainProcess pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[logo.py:52][0m 
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[startup.py:38][0m vLLM server version 0.34.0, serving model /SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[startup.py:96][0m non-default args: {'model_tag': '/SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf', 'host': '127.0.0.1', 'port': 8093, 'model': '/SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf', 'disable_log_stats': True}
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[omni_base.py:220][0m [AsyncOmni] Initializing with model /SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[omni_engine_base.py:206][0m [OmniEngine] Initializing with model /SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[omni_engine_base.py:369][0m [OmniEngine] Launching Orchestrator thread with 1 stages
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[initialization.py:455][0m Loaded OmniTransferConfig with 0 connector configurations
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[model.py:761][0m Resolved architecture: VibeVoiceForConditionalGeneration
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:01[0m [90m[model.py:2214][0m Using max model len 16384
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:22:01[0m [90m[model.py:1136][0m Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=1024.
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:22:02[0m [90m[vllm.py:1709][0m Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:22:02[0m [90m[vllm.py:1733][0m Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[vllm.py:1917][0m Cudagraph is disabled under eager mode
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[stage_utils.py:178][0m Stage 0 logical-to-physical device mapping: 0->2
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[stage_utils.py:178][0m Stage 0 logical-to-physical device mapping: 0->2
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:22:02[0m [90m[numa_utils.py:575][0m Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+W1128 12:22:05.458000 155068 .venv-pr9105/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1128 12:22:05.458000 155068 .venv-pr9105/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1128 12:22:05.458000 155068 .venv-pr9105/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+/SharedData/youhf/omni_tts/wt/pr9105_rebase_retest/.venv-pr9105/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:05[0m [90m[core.py:153][0m Initializing a V1 LLM engine (v0.34.0) with config: model='/SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf', speculative_config=None, tokenizer='/SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=16384, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [1024], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'prefill_cudagraph_capture_token_sizes': None, 'max_prefill_cudagraph_capture_tokens': None, 'decode_cudagraph_capture_request_sizes': None, 'max_decode_cudagraph_capture_requests': None, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=False, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:06[0m [90m[parallel_state.py:1935][0m world_size=1 rank=0 local_rank=0 distributed_init_method=file:///SharedData/youhf/tmp/vllm_dist_fc486cdb414f4c649d5314a0fc3041fc backend=nccl
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:06[0m [90m[parallel_state.py:2394][0m rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:07[0m [90m[memory_utils.py:49][0m Free memory on device cuda:0 (44.68/79.18 GiB) on startup is less than desired GPU memory utilization (0.90, 71.26 GiB). Capping requested memory to available free memory (44.68 GiB). This is expected when multiple Omni stages share a GPU; determine_available_memory() will subtract the model and runtime allocations from this capped budget when sizing the KV cache.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:07[0m [90m[gpu_ar_worker.py:140][0m Using MR v2 OmniARModelRunner for omni AR stage (stage_id=0 model_stage=vibevoice).
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:07[0m [90m[cuda.py:239][0m NVIDIA Confidential Computing not detected via NVML
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:07[0m [90m[factory.py:46][0m Created connector: SharedMemoryConnector
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:07[0m [90m[base.py:579][0m [LLM Worker 0] Sleep Mode DISABLED.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:07[0m [90m[base.py:579][0m [LLM Worker 0] Sleep Mode DISABLED.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[model_runner.py:412][0m Loading model from scratch...
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[cuda.py:489][0m Using AttentionBackendEnum.FLASH_ATTN backend.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[flash_attn.py:1131][0m Using FlashAttention version 3
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[interfaces.py:266][0m Contains out of vocabulary multimodal tokens? False
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[base_loader.py:95][0m Initializing model took 0.393593 seconds
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[weight_utils.py:1154][0m Filesystem type for checkpoints: GPFS. Checkpoint size: 5.04 GiB. Available RAM: 1882.30 GiB.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:08[0m [90m[weight_utils.py:1177][0m Auto-prefetch is disabled because the filesystem (GPFS) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:03<00:07,  3.69s/it]
+
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:07<00:03,  3.80s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:10<00:00,  3.34s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:10<00:00,  3.46s/it]
+
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:19[0m [90m[negative_kv.py:121][0m Allocated VibeVoice negative KV pool: layers=28 slots=4 blocks_per_slot=256 block_size=64 bytes=1.75 GiB
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:19[0m [90m[default_loader.py:543][0m Loading weights took 10.45 seconds
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:21[0m [90m[model_runner.py:441][0m Model loading took 6.91 GiB memory and 13.452180 seconds
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:21[0m [90m[topk_topp_sampler.py:119][0m Using FlashInfer for top-p & top-k sampling.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:21[0m [90m[torch_utils.py:289][0m OMP_NUM_THREADS=2 is set; leaving Torch threads at 2 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:22[0m [90m[utils.py:419][0m Using LBNHC KV cache layout.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:22[0m [90m[encoder_runner.py:131][0m Encoder cache will be initialized with a budget of 1024 tokens, and profiled with 2 audio items of the maximum feature size.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:25[0m [90m[kv_cache_utils.py:1168][0m GPU KV cache size: 74,880 tokens, Maximum concurrency for 16,384 tokens per request: 4.57x
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:25[0m [90m[base.py:579][0m [LLM Worker 0] Sleep Mode DISABLED.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:25[0m [90m[base.py:579][0m [LLM Worker 0] Sleep Mode DISABLED.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:26[0m [90m[kernel_warmup.py:591][0m Using FlashInfer managed autotune cache (root=flashinfer default). Pass --disable-flashinfer-autotune to skip autotuning.
+2026-11-28 12:23:26,642 - INFO - autotuner.py:1121 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-11-28 12:23:27,086 - INFO - autotune_cache.py:582 - flashinfer.jit: [Autotuner]: Managed autotune cache attached for this process: ManagedAutotuneCache(env_dir='/SharedData/youhf/.cache/flashinfer/autotune/v2/26c04bf39e33e734', hits=0, misses=0)
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[kernel_warmup.py:476][0m Running FlashInfer autotune with 1024 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024).
+2026-11-28 12:23:27,226 - INFO - autotuner.py:1146 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[core.py:458][0m init engine (profile, create kv cache, warmup model) took 5.77 s
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:27[0m [90m[scheduler.py:282][0m Using custom scheduler class vllm_omni.core.sched.omni_ar_scheduler.OmniARScheduler. This scheduler interface is not public and compatibility may not be maintained. If you have subclassed Scheduler instead of AsyncScheduler, you will see degraded performance due to async scheduling being disabled.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[fast_allocate.py:95][0m Decode allocate_slots fast path enabled (block_size=64)
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[stage_engine_core_client.py:198][0m [StageEngineCoreClient] stage-0 [rep-0] initializing EngineCore
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:27[0m [90m[vllm.py:1709][0m Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [33mWARNING[0m [90m11-28 12:23:27[0m [90m[vllm.py:1733][0m Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[vllm.py:1917][0m Cudagraph is disabled under eager mode
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=155068)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[stage_engine_core_proc.py:184][0m Bound native MRv2 connector readiness directly to the scheduler inbox.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:27[0m [90m[stage_engine_core_client.py:258][0m [StageEngineCoreClient] stage-0 [rep-0] EngineCore running
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:29[0m [90m[orchestrator.py:645][0m [Orchestrator] Starting event loop
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:29[0m [90m[orchestrator.py:1635][0m [Orchestrator] Event-driven orchestration loop enabled (VLLM_OMNI_EVENT_DRIVEN_ORCH): 1 LLM replica readers, 0 diffusion pollers
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:29[0m [90m[omni_engine_base.py:402][0m [OmniEngine] Orchestrator ready with 1 stages
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:29[0m [90m[omni_base.py:241][0m [AsyncOmni] AsyncOmniEngine initialized in 88.70 seconds
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:29[0m [90m[omni_base.py:259][0m [AsyncOmni] Initialized with 1 stages for model /SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[factories.py:105][0m Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[api_server.py:1074][0m Supported tasks: {'generate', 'speech'}
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:23:30[0m [90m[model.py:1931][0m Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'max_tokens': 40500}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[hf.py:743][0m Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[base.py:283][0m Multi-modal warmup completed in 0.043s
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[serving_speech.py:480][0m Speech cache configuration: SpeechCacheConfig(resolve_max_bytes=4294967296, resolve_max_entries=2048, speaker_max_bytes=536870912)
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[speaker_cache.py:245][0m Speaker cache ready (max_bytes=536870912)
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[serving_speech.py:496][0m Speaker storage: dir=/SharedData/youhf/.cache/vllm-omni/speakers, max_speakers=1000, restored=0
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[serving_speech.py:777][0m Resolved TTS serving adapter: VibeVoiceTTSAdapter
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:30[0m [90m[serving_speech.py:784][0m Loaded 0 supported speakers: []
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:23:30[0m [90m[input_processor.py:396][0m Passing raw prompts to InputProcessor is deprecated and will be removed in the future. You should instead pass the outputs of Renderer.render_cmpl() or Renderer.render_chat().
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[vibevoice.py:154][0m VibeVoice speech warmup complete in 0.7s
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[serving.py:109][0m Robot OpenPI serving disabled for model /SharedData/youhf/models/vibevoice_VibeVoice-1.5B-hf
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[api_server.py:568][0m Starting vLLM API server 0 on http://127.0.0.1:8093
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:188][0m Available routes are:
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /openapi.json, Methods: GET, HEAD
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /docs, Methods: GET, HEAD
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /docs/oauth2-redirect, Methods: GET, HEAD
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /redoc, Methods: GET, HEAD
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /load, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /version, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /kv_event_sources, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /metrics, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /tokenize, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /detokenize, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/systemone, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/decisions, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /ping, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /ping, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /invocations, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/responses, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/responses/{response_id}, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/responses/{response_id}/cancel, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/completions, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/messages, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/messages/count_tokens, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /generative_scoring, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /scale_elastic_ep, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /is_scaling_elastic_ep, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/chat/completions/render, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/messages/render, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/completions/render, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/responses/render, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/chat/completions/derender, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/completions/derender, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /inference/v1/generate, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /inference/v1/abort_requests, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/chat/completions, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/chat/completions/batch, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/audio/speech, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/audio/speech/batch, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/audio/generate, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/audio/voices, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/audio/voices, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/audio/voices/{name}, Methods: DELETE
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/step, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/reset, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/close, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/status, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /health, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/models, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/images/generations, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/images/edits, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/images/segmentations, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos/segmentations, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos/depth, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos/sync, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}, Methods: DELETE
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}/content, Methods: GET
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/omni/sleep, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/omni/wakeup, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:197][0m Route: /v1/run, Methods: POST
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:208][0m Route: /v1/audio/speech/stream, Endpoint: streaming_speech
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:208][0m Route: /v1/video/chat/stream, Endpoint: streaming_video_chat
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:208][0m Route: /v1/realtime/video, Endpoint: streaming_video_output
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:208][0m Route: /v1/realtime, Endpoint: realtime_websocket
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:208][0m Route: /v1/duplex, Endpoint: duplex_websocket
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:23:31[0m [90m[launcher.py:208][0m Route: /v1/realtime/robot/openpi, Endpoint: realtime_robot_openpi
+INFO:     Started server process [154350]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:34306 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34306 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34306 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34314 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+{"mode": "wav", "concurrency": 1, "failures": 0, "wall": 57.5571913998574, "peak_mib": 12608.0, "rtf": {"mean": 0.39657521943273344, "p50": 0.39428045873302675, "p95": 0.41402416090590893, "p99": 0.4156817065414826}, "first_ms": {"mean": 1797.5395687972195, "p50": 1723.007851280272, "p95": 2985.6405740603805, "p99": 3406.94591568783}, "playable_ms": {"mean": 1797.8753329953179, "p50": 1723.2596836984158, "p95": 2986.351741850376, "p99": 3407.647833228112}, "audio_s_per_s": 2.5296578317815683, "req_per_s": 0.5559687542377073}
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40016 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40040 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40028 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40054 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+{"mode": "wav", "concurrency": 4, "failures": 0, "wall": 55.75523167848587, "peak_mib": 12608.0, "rtf": {"mean": 1.6068134735527244, "p50": 1.5843957794258887, "p95": 2.6589124818320813, "p99": 3.513331104669122}, "first_ms": {"mean": 6631.31960836472, "p50": 6926.436624489725, "p95": 8811.23703205958, "p99": 9684.670350514352}, "playable_ms": {"mean": 6631.6459670779295, "p50": 6926.782079041004, "p95": 8811.751057580113, "p99": 9685.057178661227}, "audio_s_per_s": 2.6114141331096343, "req_per_s": 0.5739371721120076}
+INFO:     127.0.0.1:47362 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47368 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47364 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47374 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47386 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47392 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47394 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47396 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47404 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47410 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47418 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47420 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47424 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47426 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47442 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47454 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47362 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47368 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47364 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47374 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47386 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47392 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47394 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47396 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47404 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47410 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47418 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47420 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47424 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47426 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47442 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47454 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+{"mode": "wav", "concurrency": 16, "failures": 0, "wall": 57.74517250806093, "peak_mib": 12610.0, "rtf": {"mean": 5.223361432089774, "p50": 5.3223043450532685, "p95": 10.358726589919943, "p99": 11.7297165466325}, "first_ms": {"mean": 21739.341260690708, "p50": 26079.05016746372, "p95": 31124.208851344883, "p99": 32132.69484013319}, "playable_ms": {"mean": 21739.719053264707, "p50": 26079.589776694775, "p95": 31124.632537271827, "p99": 32133.036558255553}, "audio_s_per_s": 2.5214228943497394, "req_per_s": 0.5541588778790636}
+INFO:     127.0.0.1:38950 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38950 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38950 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+{"mode": "pcm", "concurrency": 1, "failures": 0, "wall": 58.92284254543483, "peak_mib": 12610.0, "rtf": {"mean": 0.4065650542422919, "p50": 0.40287331751291444, "p95": 0.42842418007695904, "p99": 0.4341145965859171}, "first_ms": {"mean": 71.5900220675394, "p50": 71.8725360929966, "p95": 75.50125131383538, "p99": 76.200195774436}, "playable_ms": {"mean": 81.55729784630239, "p50": 71.8725360929966, "p95": 144.82174729928363, "p99": 235.07443092763424}, "audio_s_per_s": 2.47102810574234, "req_per_s": 0.5430831001631516}
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59148 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59168 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+{"mode": "pcm", "concurrency": 4, "failures": 0, "wall": 57.30826367624104, "peak_mib": 12610.0, "rtf": {"mean": 1.6442134470979046, "p50": 1.6189649364277092, "p95": 2.6941824439908655, "p99": 3.531921251521975}, "first_ms": {"mean": 5090.811869013123, "p50": 5139.296745881438, "p95": 7339.676536526531, "p99": 8321.237466782333}, "playable_ms": {"mean": 5100.376576127019, "p50": 5139.296745881438, "p95": 7339.676536526531, "p99": 8321.237466782333}, "audio_s_per_s": 2.540645810219567, "req_per_s": 0.558383694553751}
+INFO:     127.0.0.1:41390 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41400 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41414 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41418 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41446 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41432 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41450 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41460 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41466 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41474 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41488 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41494 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41508 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41512 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41522 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41532 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41390 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41400 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41414 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41418 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41446 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41432 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41450 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41460 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41466 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41474 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41488 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41494 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41508 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41512 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41522 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41532 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+{"mode": "pcm", "concurrency": 16, "failures": 0, "wall": 57.484764877706766, "peak_mib": 12610.0, "rtf": {"mean": 5.28950064108861, "p50": 5.387692063264753, "p95": 10.575000223320195, "p99": 11.965644729328954}, "first_ms": {"mean": 20242.30923515279, "p50": 24586.7939889431, "p95": 29258.00812393427, "p99": 29595.727362409234}, "playable_ms": {"mean": 20251.815844676457, "p50": 24663.83434459567, "p95": 29258.00812393427, "p99": 29595.727362409234}, "audio_s_per_s": 2.5328450122349775, "req_per_s": 0.5566692334582368}
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[launcher.py:256][0m [shutdown] API server: shutdown triggered
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[launcher.py:269][0m [shutdown] API server: stopping engine client mode=abort timeout=0s
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[omni_base.py:796][0m [AsyncOmni] Shutting down
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[omni_engine_base.py:993][0m [OmniEngine] Shutting down Orchestrator
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[orchestrator.py:842][0m [Orchestrator] Received shutdown signal
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[orchestrator.py:4111][0m [Orchestrator] Shutting down all 1 client(s)
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[core_client.py:822][0m [shutdown] MPClient: start timeout=default
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[core_client.py:824][0m [shutdown] MPClient: stopping engine manager
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:27[0m [90m[utils.py:628][0m [shutdown] Process manager: send sigterm to process StageEngineCoreProc_stage0_replica0
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:29:32[0m [90m[utils.py:648][0m [shutdown] Process manager: force killing remaining processes count=1
+[0;36m(APIServer pid=154350)[0;0m [33mWARNING[0m [90m11-28 12:29:32[0m [90m[utils.py:653][0m [shutdown] Process manager: force killing remaining process StageEngineCoreProc_stage0_replica0 pid 155068
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[core_client.py:826][0m [shutdown] MPClient: engine manager stopped
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[core_client.py:827][0m [shutdown] MPClient: cleaning up background resources
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[core_client.py:829][0m [shutdown] MPClient: complete
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[stage_pool.py:2296][0m [StagePool] Stage 0 replica 0 shut down
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[launcher.py:278][0m [shutdown] API server: engine client stopped
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[launcher.py:281][0m [shutdown] API server: signalling HTTP server shutdown
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[launcher.py:304][0m [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+[0;36m(APIServer pid=154350)[0;0m [32mINFO[0m [90m11-28 12:29:32[0m [90m[omni_base.py:796][0m [AsyncOmni] Shutting down
+Pre-test device status:
+[Device Memory Monitor] Waiting for device(s) 2 to free memory, Condition: Memory usage ratio ≤ 5.0% (excl. Whisper worker)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+[Device Memory Status] Current usage (engine view excludes Whisper worker):
+  Device 2: 34.0GiB/79.2GiB (42.9%)
+Device cleanup note: [Device Memory Timeout] Device(s) 2 still don't meet memory condition after 64.9 seconds
+Condition: Memory usage ratio ≤ 5.0% (excl. Whisper worker)
+Current status:
+  Device 2: 34.0GiB/79.2GiB
+Post-test device status:
+
+================================================================================
+NVIDIA GPU Information (nvidia-smi)
+================================================================================
+Sat Nov 28 12:30:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:1B:00.0 Off |                    0 |
+| N/A   43C    P0            133W /  300W |   47423MiB /  81559MiB |     39%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA H100 80GB HBM3          On  |   00000000:29:00.0 Off |                    0 |
+| N/A   34C    P0            124W /  300W |   47421MiB /  81559MiB |     37%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA H100 80GB HBM3          On  |   00000000:45:00.0 Off |                    0 |
+| N/A   34C    P0             99W /  300W |   34807MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+... (showing first 20 of 60 lines)
+
+================================================================================
+Detailed GPU Processes (nvidia-smi pmon)
+================================================================================
+# gpu         pid   type     sm    mem    enc    dec    jpg    ofa    command 
+# Idx           #    C/G      %      %      %      %      %      %    name 
+    0     152715     C      -      -      -      -      -      -    python         
+    0     155073     C     38      7      -      -      -      -    VLLM::StageEngi
+    0    3403070     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    1     152717     C      -      -      -      -      -      -    python         
+    1     155078     C     36      6      -      -      -      -    VLLM::StageEngi
+    1    3403071     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    2     152719     C      -      -      -      -      -      -    python         
+    2    3403072     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    3    3403073     C      -      -      -      -      -      -    vLLM-Omni::Diff
+    4    3428836     C      0      0      -      -      -      -    VLLM::Worker_TP
+    5    3428837     C      0      0      -      -      -      -    VLLM::Worker_TP
+    6    3428838     C      0      0      -      -      -      -    VLLM::Worker_TP
+    7    3428839     C      0      0      -      -      -      -    VLLM::Worker_TP

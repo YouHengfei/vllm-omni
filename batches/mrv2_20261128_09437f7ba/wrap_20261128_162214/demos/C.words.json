@@ -1,0 +1,542 @@
+[
+  {
+    "word": " The",
+    "start": 0.0,
+    "end": 0.76,
+    "probability": 0.6382191777229309
+  },
+  {
+    "word": " first",
+    "start": 0.76,
+    "end": 0.94,
+    "probability": 0.6021406650543213
+  },
+  {
+    "word": " speaker",
+    "start": 0.94,
+    "end": 1.28,
+    "probability": 0.9961393475532532
+  },
+  {
+    "word": " welcomes",
+    "start": 1.28,
+    "end": 1.68,
+    "probability": 0.9921466112136841
+  },
+  {
+    "word": " the",
+    "start": 1.68,
+    "end": 1.84,
+    "probability": 0.9952901601791382
+  },
+  {
+    "word": " audience",
+    "start": 1.84,
+    "end": 2.16,
+    "probability": 0.9968626499176025
+  },
+  {
+    "word": " to",
+    "start": 2.16,
+    "end": 2.38,
+    "probability": 0.9960941672325134
+  },
+  {
+    "word": " the",
+    "start": 2.38,
+    "end": 2.46,
+    "probability": 0.9938539266586304
+  },
+  {
+    "word": " show",
+    "start": 2.46,
+    "end": 2.74,
+    "probability": 0.9969606995582581
+  },
+  {
+    "word": " and",
+    "start": 2.74,
+    "end": 3.16,
+    "probability": 0.8024258017539978
+  },
+  {
+    "word": " introduces",
+    "start": 3.16,
+    "end": 3.6,
+    "probability": 0.9946305751800537
+  },
+  {
+    "word": " the",
+    "start": 3.6,
+    "end": 3.86,
+    "probability": 0.9974053502082825
+  },
+  {
+    "word": " agenda",
+    "start": 3.86,
+    "end": 4.16,
+    "probability": 0.9921233057975769
+  },
+  {
+    "word": " for",
+    "start": 4.16,
+    "end": 4.36,
+    "probability": 0.9943073391914368
+  },
+  {
+    "word": " today's",
+    "start": 4.36,
+    "end": 4.7,
+    "probability": 0.9952388405799866
+  },
+  {
+    "word": " presentation,",
+    "start": 4.7,
+    "end": 5.18,
+    "probability": 0.9981024861335754
+  },
+  {
+    "word": " covering",
+    "start": 5.7,
+    "end": 6.02,
+    "probability": 0.9909127950668335
+  },
+  {
+    "word": " the",
+    "start": 6.02,
+    "end": 6.24,
+    "probability": 0.9917716383934021
+  },
+  {
+    "word": " recent",
+    "start": 6.24,
+    "end": 6.5,
+    "probability": 0.998830258846283
+  },
+  {
+    "word": " progress",
+    "start": 6.5,
+    "end": 6.94,
+    "probability": 0.9976698756217957
+  },
+  {
+    "word": " on",
+    "start": 6.94,
+    "end": 7.3,
+    "probability": 0.9931495785713196
+  },
+  {
+    "word": " model",
+    "start": 7.3,
+    "end": 7.58,
+    "probability": 0.9812683463096619
+  },
+  {
+    "word": " adaptation",
+    "start": 7.58,
+    "end": 8.04,
+    "probability": 0.9960030913352966
+  },
+  {
+    "word": " and",
+    "start": 8.04,
+    "end": 8.42,
+    "probability": 0.9976330995559692
+  },
+  {
+    "word": " serving.",
+    "start": 8.42,
+    "end": 8.7,
+    "probability": 0.9930903315544128
+  },
+  {
+    "word": " The",
+    "start": 9.52,
+    "end": 9.86,
+    "probability": 0.8759627342224121
+  },
+  {
+    "word": " second",
+    "start": 9.86,
+    "end": 10.12,
+    "probability": 0.9946634769439697
+  },
+  {
+    "word": " speaker",
+    "start": 10.12,
+    "end": 10.54,
+    "probability": 0.9896206855773926
+  },
+  {
+    "word": " thanks",
+    "start": 10.54,
+    "end": 10.86,
+    "probability": 0.9443839192390442
+  },
+  {
+    "word": " everyone",
+    "start": 10.86,
+    "end": 11.22,
+    "probability": 0.9925910234451294
+  },
+  {
+    "word": " for",
+    "start": 11.22,
+    "end": 11.48,
+    "probability": 0.9968937635421753
+  },
+  {
+    "word": " coming",
+    "start": 11.48,
+    "end": 11.78,
+    "probability": 0.9991078972816467
+  },
+  {
+    "word": " and",
+    "start": 11.78,
+    "end": 12.2,
+    "probability": 0.7794815301895142
+  },
+  {
+    "word": " explains",
+    "start": 12.2,
+    "end": 12.56,
+    "probability": 0.9959563612937927
+  },
+  {
+    "word": " that",
+    "start": 12.56,
+    "end": 12.82,
+    "probability": 0.994671642780304
+  },
+  {
+    "word": " the",
+    "start": 12.82,
+    "end": 12.94,
+    "probability": 0.9838783740997314
+  },
+  {
+    "word": " demonstration",
+    "start": 12.94,
+    "end": 13.44,
+    "probability": 0.9944444298744202
+  },
+  {
+    "word": " will",
+    "start": 13.44,
+    "end": 13.84,
+    "probability": 0.9944677352905273
+  },
+  {
+    "word": " cover",
+    "start": 13.84,
+    "end": 14.08,
+    "probability": 0.9988143444061279
+  },
+  {
+    "word": " voice",
+    "start": 14.08,
+    "end": 14.38,
+    "probability": 0.9855316877365112
+  },
+  {
+    "word": " cloning",
+    "start": 14.38,
+    "end": 14.68,
+    "probability": 0.8699568808078766
+  },
+  {
+    "word": " quality,",
+    "start": 14.68,
+    "end": 15.22,
+    "probability": 0.9825297594070435
+  },
+  {
+    "word": " multi",
+    "start": 15.84,
+    "end": 16.02,
+    "probability": 0.9170005321502686
+  },
+  {
+    "word": "-speaker",
+    "start": 16.02,
+    "end": 16.48,
+    "probability": 0.9735998709996542
+  },
+  {
+    "word": " handling,",
+    "start": 16.48,
+    "end": 16.9,
+    "probability": 0.9979923963546753
+  },
+  {
+    "word": " and",
+    "start": 17.26,
+    "end": 17.64,
+    "probability": 0.9979462027549744
+  },
+  {
+    "word": " the",
+    "start": 17.64,
+    "end": 17.88,
+    "probability": 0.9731495976448059
+  },
+  {
+    "word": " reference",
+    "start": 17.88,
+    "end": 18.16,
+    "probability": 0.9905362725257874
+  },
+  {
+    "word": " mapping",
+    "start": 18.16,
+    "end": 18.62,
+    "probability": 0.8996222615242004
+  },
+  {
+    "word": " behavior.",
+    "start": 18.62,
+    "end": 19.14,
+    "probability": 0.7896974682807922
+  },
+  {
+    "word": " I",
+    "start": 19.88,
+    "end": 20.42,
+    "probability": 0.7258579730987549
+  },
+  {
+    "word": " measured",
+    "start": 20.42,
+    "end": 20.8,
+    "probability": 0.9539830684661865
+  },
+  {
+    "word": " the",
+    "start": 20.8,
+    "end": 21.04,
+    "probability": 0.9969990253448486
+  },
+  {
+    "word": " wind",
+    "start": 21.04,
+    "end": 21.32,
+    "probability": 0.9943227767944336
+  },
+  {
+    "word": " in",
+    "start": 21.32,
+    "end": 21.48,
+    "probability": 0.9733878970146179
+  },
+  {
+    "word": " the",
+    "start": 21.48,
+    "end": 21.62,
+    "probability": 0.9939033389091492
+  },
+  {
+    "word": " valley",
+    "start": 21.62,
+    "end": 21.94,
+    "probability": 0.9592668414115906
+  },
+  {
+    "word": " before",
+    "start": 21.94,
+    "end": 22.5,
+    "probability": 0.9484214186668396
+  },
+  {
+    "word": " the",
+    "start": 22.5,
+    "end": 22.74,
+    "probability": 0.9978844523429871
+  },
+  {
+    "word": " sun",
+    "start": 22.74,
+    "end": 23.04,
+    "probability": 0.981744110584259
+  },
+  {
+    "word": " rose",
+    "start": 23.04,
+    "end": 23.3,
+    "probability": 0.9899278283119202
+  },
+  {
+    "word": " above",
+    "start": 23.3,
+    "end": 23.66,
+    "probability": 0.9943706393241882
+  },
+  {
+    "word": " the",
+    "start": 23.66,
+    "end": 23.92,
+    "probability": 0.9957066178321838
+  },
+  {
+    "word": " ridge.",
+    "start": 23.92,
+    "end": 24.3,
+    "probability": 0.9875626564025879
+  },
+  {
+    "word": " The",
+    "start": 25.14,
+    "end": 25.36,
+    "probability": 0.9911189675331116
+  },
+  {
+    "word": " instruments",
+    "start": 25.36,
+    "end": 25.78,
+    "probability": 0.9958357810974121
+  },
+  {
+    "word": " were",
+    "start": 25.78,
+    "end": 26.12,
+    "probability": 0.9931313395500183
+  },
+  {
+    "word": " quiet",
+    "start": 26.12,
+    "end": 26.56,
+    "probability": 0.9935842156410217
+  },
+  {
+    "word": " until",
+    "start": 26.56,
+    "end": 27.04,
+    "probability": 0.9869338274002075
+  },
+  {
+    "word": " dawn.",
+    "start": 27.04,
+    "end": 27.5,
+    "probability": 0.9992722868919373
+  },
+  {
+    "word": " Along",
+    "start": 28.16,
+    "end": 28.68,
+    "probability": 0.23869827389717102
+  },
+  {
+    "word": " the",
+    "start": 28.68,
+    "end": 28.9,
+    "probability": 0.9870365858078003
+  },
+  {
+    "word": " shore,",
+    "start": 28.9,
+    "end": 29.06,
+    "probability": 0.9962525367736816
+  },
+  {
+    "word": " the",
+    "start": 29.38,
+    "end": 29.46,
+    "probability": 0.9879078269004822
+  },
+  {
+    "word": " last",
+    "start": 29.46,
+    "end": 29.72,
+    "probability": 0.9924243688583374
+  },
+  {
+    "word": " boat",
+    "start": 29.72,
+    "end": 29.98,
+    "probability": 0.9954895377159119
+  },
+  {
+    "word": " returned",
+    "start": 29.98,
+    "end": 30.46,
+    "probability": 0.9782260060310364
+  },
+  {
+    "word": " to",
+    "start": 30.46,
+    "end": 30.68,
+    "probability": 0.9927191734313965
+  },
+  {
+    "word": " the",
+    "start": 30.68,
+    "end": 30.78,
+    "probability": 0.9746984839439392
+  },
+  {
+    "word": " harbor.",
+    "start": 30.78,
+    "end": 31.02,
+    "probability": 0.7626512050628662
+  },
+  {
+    "word": " We",
+    "start": 31.6,
+    "end": 31.7,
+    "probability": 0.9873768091201782
+  },
+  {
+    "word": " packed",
+    "start": 31.7,
+    "end": 31.96,
+    "probability": 0.9755812883377075
+  },
+  {
+    "word": " the",
+    "start": 31.96,
+    "end": 32.1,
+    "probability": 0.9847999811172485
+  },
+  {
+    "word": " maps",
+    "start": 32.1,
+    "end": 32.38,
+    "probability": 0.941070556640625
+  },
+  {
+    "word": " and",
+    "start": 32.38,
+    "end": 32.7,
+    "probability": 0.8846365809440613
+  },
+  {
+    "word": " agreed",
+    "start": 32.7,
+    "end": 32.94,
+    "probability": 0.9913846254348755
+  },
+  {
+    "word": " to",
+    "start": 32.94,
+    "end": 33.12,
+    "probability": 0.9974122643470764
+  },
+  {
+    "word": " sail",
+    "start": 33.12,
+    "end": 33.4,
+    "probability": 0.9993478655815125
+  },
+  {
+    "word": " again",
+    "start": 33.4,
+    "end": 33.66,
+    "probability": 0.9952694773674011
+  },
+  {
+    "word": " tomorrow.",
+    "start": 33.66,
+    "end": 34.06,
+    "probability": 0.9882374405860901
+  }
+]

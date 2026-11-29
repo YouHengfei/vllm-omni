@@ -1,0 +1,193 @@
+=== [1] DCO & DIFF CHECK (c05263194..HEAD) ===
+Linear commits: 17, missing DCO: []
+DCO & linear history OK
+=== [2] GITHUB ACTIONS check_test_marks.py ===
+check_test_marks OK
+=== [3] FULL-DIFF PRE-COMMIT ===
+check yaml.............................................................................Passed
+debug statements (python)..............................................................Passed
+fix end of files.......................................................................Passed
+mixed line ending......................................................................Passed
+trim trailing whitespace...............................................................Passed
+ruff check.............................................................................Passed
+ruff format............................................................................Passed
+typos..................................................................................Passed
+Lint GitHub Actions workflow files.................................(no files to check)Skipped
+markdownlint-cli2......................................................................Passed
+Run mypy for Python 3.10...............................................................Passed
+Ensure test files have CI marks (no direct SKU or bare platform).......................Passed
+Ratchet TTS per-model branches out of serving_speech.py................................Passed
+- hook id: check-tts-adapter-migration
+- duration: 0.11s
+
+check_tts_adapter: vllm_omni/entrypoints/openai/serving_speech.py: 3 `_tts_model_type` comparisons, below the budget of 4. Lower MAX_MODEL_TYPE_BRANCHES to 3 in tools/pre_commit/check_tts_adapter.py to hold the new ground.
+
+Lint shell scripts.................................................(no files to check)Skipped
+Check SPDX headers.....................................................................Passed
+Check forbidden imports................................................................Passed
+Prevent new torch.cuda API calls.......................................................Passed
+Validate Buildkite Pipelines...........................................................Passed
+Suggestion.............................................................................Passed
+- hook id: suggestion
+- duration: 0s
+
+To bypass all the pre-commit hooks, add --no-verify to git commit. To skip a specific hook, prefix the commit command with SKIP=<hook-id>.
+
+pre-commit OK
+=== [4] MYPY 3.12 ON CHANGED PYTHON FILES ===
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:58: error: Argument "revision" to "from_pretrained" of "FeatureExtractionMixin" has incompatible type "str | None"; expected "str"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:104: error: "object" has no attribute "__iter__"; maybe "__dir__" or "__str__"? (not iterable)  [attr-defined]
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:111: error: Argument 1 to "__call__" of "VibeVoiceAcousticTokenizerFeatureExtractor" has incompatible type "object"; expected "ndarray[tuple[Any, ...], dtype[Any]] | Tensor | Sequence[ndarray[tuple[Any, ...], dtype[Any]]] | Sequence[Tensor]"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:123: error: Argument 1 to "len" has incompatible type "object"; expected "Sized"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:146: error: Item "list[NestedTensors]" of "list[NestedTensors] | list[Tensor] | Tensor | tuple[Tensor, ...]" has no attribute "item"  [union-attr]
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:146: error: Item "list[Tensor]" of "list[NestedTensors] | list[Tensor] | Tensor | tuple[Tensor, ...]" has no attribute "item"  [union-attr]
+vllm_omni/model_executor/models/vibevoice/processing_vibevoice.py:146: error: Item "tuple[Tensor, ...]" of "list[NestedTensors] | list[Tensor] | Tensor | tuple[Tensor, ...]" has no attribute "item"  [union-attr]
+tests/model_executor/models/vibevoice/test_vibevoice_prompt.py:95: error: Value of type "object" is not indexable  [index]
+vllm_omni/model_executor/models/vibevoice/model_state.py:33: error: Item "Tensor" of "Tensor | Module" has no attribute "begin_step"  [union-attr]
+vllm_omni/model_executor/models/vibevoice/model_state.py:33: error: "Tensor" not callable  [operator]
+vllm_omni/model_executor/models/vibevoice/model_state.py:42: error: Item "Tensor" of "Tensor | Module" has no attribute "release"  [union-attr]
+vllm_omni/model_executor/models/vibevoice/model_state.py:42: error: "Tensor" not callable  [operator]
+vllm_omni/model_executor/models/vibevoice/model_state.py:46: error: Item "Tensor" of "Tensor | Module" has no attribute "release"  [union-attr]
+vllm_omni/model_executor/models/vibevoice/model_state.py:46: error: "Tensor" not callable  [operator]
+vllm_omni/model_executor/models/vibevoice/model_state.py:50: error: Argument 2 to "VibeVoiceSampler" has incompatible type "Tensor | Module"; expected "VibeVoiceStatefulInference"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:219: error: "DPMSolverMultistepScheduler" has no attribute "set_timesteps"  [attr-defined]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:220: error: "DPMSolverMultistepScheduler" has no attribute "timesteps"  [attr-defined]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:226: error: "DPMSolverMultistepScheduler" has no attribute "step"  [attr-defined]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:301: error: Argument 1 to "reference_embeddings" of "VibeVoiceModel" has incompatible type "object"; expected "Tensor | Sequence[Tensor]"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:301: error: Argument 2 to "reference_embeddings" of "VibeVoiceModel" has incompatible type "object"; expected "Tensor | Sequence[Tensor]"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:301: error: Argument 3 to "reference_embeddings" of "VibeVoiceModel" has incompatible type "object"; expected "Tensor | Sequence[Tensor] | None"  [arg-type]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:356: error: "ModelConfig" has no attribute "use_v2_model_runner"  [attr-defined]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:374: error: Unsupported operand types for - ("None" and "int")  [operator]
+vllm_omni/model_executor/models/vibevoice/vibevoice.py:374: note: Left operand is of type "int | None"
+tests/model_executor/models/vibevoice/test_vibevoice_runtime.py:232: error: No overload variant of "__setitem__" of "list" matches argument types "int", "VibeVoiceAcousticTokenizerConv1dPaddingCache"  [call-overload]
+tests/model_executor/models/vibevoice/test_vibevoice_runtime.py:232: note: Possible overload variants:
+tests/model_executor/models/vibevoice/test_vibevoice_runtime.py:232: note:     def __setitem__(self, SupportsIndex, None, /) -> None
+tests/model_executor/models/vibevoice/test_vibevoice_runtime.py:232: note:     def __setitem__(self, slice, Iterable[None], /) -> None
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:59: error: Argument "limit_per_prompt" to "MultiModalConfig" has incompatible type "dict[str, Any | int]"; expected "MultiModalDummyOptions"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: error: "type[Module]" has no attribute "_processor_factory"  [attr-defined]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: error: Argument 2 to "InputProcessingContext" has incompatible type "TokenizersBackend"; expected "TokenizerLike | None"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note: Following member(s) of "TokenizersBackend" have conflicts:
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:     Expected:
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:         def apply_chat_template(self, messages: list[ChatCompletionDeveloperMessageParam | ChatCompletionSystemMessageParam | ChatCompletionUserMessageParam | ChatCompletionAssistantMessageParam | ChatCompletionToolMessageParam | ChatCompletionFunctionMessageParam | CustomChatCompletionMessageParam | Any], tools: list[dict[str, Any]] | None = ..., **kwargs: Any) -> str | list[int]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:     Got:
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:         def apply_chat_template(self, conversation: list[dict[str, str]] | list[list[dict[str, str]]], tools: list[dict[Any, Any] | Callable[..., Any]] | None = ..., documents: list[dict[str, str]] | None = ..., chat_template: str | None = ..., add_generation_prompt: bool = ..., continue_final_message: bool | str = ..., tokenize: bool = ..., sanitize_control_tokens: bool = ..., padding: bool | str | PaddingStrategy = ..., truncation: bool = ..., max_length: int | None = ..., return_tensors: str | TensorType | None = ..., return_dict: bool = ..., return_assistant_tokens_mask: bool = ..., tokenizer_kwargs: dict[str, Any] | None = ..., **kwargs: Any) -> str | list[int] | list[str] | list[list[int]] | BatchEncoding[Any]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:     Expected:
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:         def convert_ids_to_tokens(self, ids: Sequence[int], skip_special_tokens: bool = ...) -> list[str]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:     Got:
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:         def convert_ids_to_tokens(self, ids: int | list[int], skip_special_tokens: bool = ...) -> str | list[str]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:70: note:     <3 more conflict(s) not shown>
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:84: error: Argument 1 to "VibeVoiceConfig" has incompatible type "**dict[str, object]"; expected "dict[str, Any] | PreTrainedConfig | None"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:84: note: "Dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:84: note: Consider using "Mapping" instead, which is covariant in the value type
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:84: error: Argument 1 to "VibeVoiceConfig" has incompatible type "**dict[str, object]"; expected "dict[str, Any] | VibeVoiceDiffusionHeadConfig | None"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:84: error: Argument 1 to "VibeVoiceConfig" has incompatible type "**dict[str, object]"; expected "int"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:95: error: "type[Module]" has no attribute "get_placeholder_str"  [attr-defined]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:114: error: Argument 1 to "_check_supported_config" has incompatible type "SimpleNamespace"; expected "VllmConfig"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_config.py:128: error: Argument 1 to "_check_supported_config" has incompatible type "SimpleNamespace"; expected "VllmConfig"  [arg-type]
+tests/model_executor/models/vibevoice/conftest.py:34: error: Argument 1 to "_encode_references" of "VibeVoiceModel" has incompatible type "SimpleNamespace"; expected "VibeVoiceModel"  [arg-type]
+tests/model_executor/models/vibevoice/conftest.py:35: error: Argument 1 to "reference_embeddings" of "VibeVoiceModel" has incompatible type "SimpleNamespace"; expected "VibeVoiceModel"  [arg-type]
+tests/model_executor/models/vibevoice/test_vibevoice_model_state.py:25: error: Only concrete class can be given where "type[VibeVoiceForConditionalGeneration]" is expected  [type-abstract]
+tests/model_executor/models/vibevoice/test_vibevoice_model_state.py:31: error: Incompatible types in assignment (expression has type "None", variable has type "VocabParallelEmbedding")  [assignment]
+tests/model_executor/models/vibevoice/test_vibevoice_model_state.py:32: error: Incompatible types in assignment (expression has type "Callable[[Any, Any], Any]", variable has type "LogitsProcessor")  [assignment]
+tests/model_executor/models/vibevoice/test_vibevoice_model_state.py:93: error: List item 0 has incompatible type "object"; expected "VibeVoiceAcousticTokenizerConv1dPaddingCache"  [list-item]
+tests/model_executor/models/vibevoice/test_vibevoice_model_state.py:94: error: List item 0 has incompatible type "object"; expected "VibeVoiceAcousticTokenizerConv1dPaddingCache"  [list-item]
+vllm_omni/entrypoints/openai/serving_speech.py:870: error: "EngineClient" has no attribute "stage_configs"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:873: error: "EngineClient" has no attribute "stage_configs"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:1292: error: Argument 1 to "Path" has incompatible type "str | None"; expected "str | PathLike[str]"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:1310: error: Argument 1 to "Path" has incompatible type "str | None"; expected "str | PathLike[str]"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:1738: error: Argument 2 to "_finalize_fetched_ref_audio" of "OmniOpenAIServingSpeech" has incompatible type "int | float"; expected "int"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2482: error: "EngineClient" has no attribute "default_sampling_params_list"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:2570: error: "EngineClient" has no attribute "stage_configs"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:2644: error: Argument 1 to "generate_speech_segments" has incompatible type "EngineClient"; expected "AsyncOmni"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2654: error: Unexpected keyword argument "sampling_params_list" for "generate" of "EngineClient"; did you mean "sampling_params"?  [call-arg]
+.venv-pr9105/lib/python3.12/site-packages/vllm/engine/protocol.py:94: note: "generate" of "EngineClient" defined here
+vllm_omni/entrypoints/openai/serving_speech.py:2654: error: Unexpected keyword argument "output_modalities" for "generate" of "EngineClient"  [call-arg]
+.venv-pr9105/lib/python3.12/site-packages/vllm/engine/protocol.py:94: note: "generate" of "EngineClient" defined here
+vllm_omni/entrypoints/openai/serving_speech.py:2654: error: Unexpected keyword argument "arrival_time" for "generate" of "EngineClient"  [call-arg]
+.venv-pr9105/lib/python3.12/site-packages/vllm/engine/protocol.py:94: note: "generate" of "EngineClient" defined here
+vllm_omni/entrypoints/openai/serving_speech.py:2654: error: Unexpected keyword argument "watermarking" for "generate" of "EngineClient"  [call-arg]
+.venv-pr9105/lib/python3.12/site-packages/vllm/engine/protocol.py:94: note: "generate" of "EngineClient" defined here
+vllm_omni/entrypoints/openai/serving_speech.py:716: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_engine"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:717: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_model_names"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:718: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_model_name"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:2654: error: Incompatible types in assignment (expression has type "AsyncGenerator[RequestOutput, None]", variable has type "AsyncIterator[OmniRequestOutput]")  [assignment]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "SamplingParams"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "str | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: note: Maybe you forgot to use "await"?
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "LoRARequest | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "dict[str, Any] | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: note: "Dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+vllm_omni/entrypoints/openai/serving_speech.py:2660: note: Consider using "Mapping" instead, which is covariant in the value type
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "Mapping[str, str] | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "int"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "int | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "KvHintsEnvelope | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2660: error: Argument 6 to "generate" of "EngineClient" has incompatible type "**dict[str, Future[None]]"; expected "bool | None"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:2926: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_model_name"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:2939: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_engine"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:3013: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_engine"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:3103: error: Incompatible return value type (got "tuple[str, ErrorResponse]", expected "tuple[str, Response | None]")  [return-value]
+vllm_omni/entrypoints/openai/serving_speech.py:3107: error: Incompatible return value type (got "tuple[str, ErrorResponse]", expected "tuple[str, Response | None]")  [return-value]
+vllm_omni/entrypoints/openai/serving_speech.py:3150: error: "OmniOpenAIServingSpeech" has no attribute "_diffusion_model_names"  [attr-defined]
+vllm_omni/entrypoints/openai/serving_speech.py:3159: error: Argument 1 to "_check_model" of "BaseServing" has incompatible type "OpenAICreateSpeechRequest"; expected "CompletionRequest | TokenizeCompletionRequest | DetokenizeRequest | DerenderCompletionRequest | DerenderCompletionStreamRequest | ChatCompletionRequest | BatchChatCompletionRequest | TokenizeChatRequest | DerenderChatRequest | DerenderChatStreamRequest | TranscriptionRequest | TranslationRequest | ResponsesRequest | GenerateRequest | EmbeddingCompletionRequest | EmbeddingChatRequest | EmbeddingBatchChatRequest | EmbeddingChatInputRequest | EmbeddingBatchChatInputRequest | EmbeddingCompletionRequest | ClassificationCompletionRequest | PoolingCompletionRequest | TokenEmbeddingRequest | EmbeddingChatRequest | EmbeddingChatInputRequest | ClassificationChatRequest | PoolingChatRequest | IOProcessorRequest[Any] | ScoreQueriesDocumentsRequest | ScoreQueriesItemsRequest | ScoreDataRequest | ScoreTextRequest | RerankRequest | CohereEmbedRequest"  [arg-type]
+vllm_omni/entrypoints/openai/serving_speech.py:3418: error: Argument 1 to "_check_model" of "BaseServing" has incompatible type "BatchSpeechRequest"; expected "CompletionRequest | TokenizeCompletionRequest | DetokenizeRequest | DerenderCompletionRequest | DerenderCompletionStreamRequest | ChatCompletionRequest | BatchChatCompletionRequest | TokenizeChatRequest | DerenderChatRequest | DerenderChatStreamRequest | TranscriptionRequest | TranslationRequest | ResponsesRequest | GenerateRequest | EmbeddingCompletionRequest | EmbeddingChatRequest | EmbeddingBatchChatRequest | EmbeddingChatInputRequest | EmbeddingBatchChatInputRequest | EmbeddingCompletionRequest | ClassificationCompletionRequest | PoolingCompletionRequest | TokenEmbeddingRequest | EmbeddingChatRequest | EmbeddingChatInputRequest | ClassificationChatRequest | PoolingChatRequest | IOProcessorRequest[Any] | ScoreQueriesDocumentsRequest | ScoreQueriesItemsRequest | ScoreDataRequest | ScoreTextRequest | RerankRequest | CohereEmbedRequest"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:36: error: Argument 1 to "_validate_ref_audio_format" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:37: error: Argument 1 to "_apply_uploaded_speaker" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:208: error: Argument 1 to "_ref_audio_max_duration" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:212: error: Argument 1 to "_finalize_fetched_ref_audio" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:215: error: Argument 1 to "_finalize_fetched_ref_audio" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:221: error: Argument 1 to "_ref_audio_max_duration" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:224: error: Argument 1 to "_finalize_fetched_ref_audio" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:230: error: Argument 1 to "_ref_audio_max_duration" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:260: error: Argument 1 to "_ref_audio_max_duration" of "OmniOpenAIServingSpeech" has incompatible type "SimpleNamespace"; expected "OmniOpenAIServingSpeech"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:271: error: Argument 2 to "upload_voice" of "OmniOpenAIServingSpeech" has incompatible type "_FakeUploadFile"; expected "UploadFile"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:275: error: Argument 2 to "upload_voice" of "OmniOpenAIServingSpeech" has incompatible type "_FakeUploadFile"; expected "UploadFile"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:284: error: Argument 2 to "upload_voice" of "OmniOpenAIServingSpeech" has incompatible type "_FakeUploadFile"; expected "UploadFile"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:293: error: Argument 2 to "upload_voice" of "OmniOpenAIServingSpeech" has incompatible type "_FakeUploadFile"; expected "UploadFile"  [arg-type]
+tests/entrypoints/openai_api/test_vibevoice_adapter.py:310: error: Argument 2 to "upload_voice" of "OmniOpenAIServingSpeech" has incompatible type "_FakeUploadFile"; expected "UploadFile"  [arg-type]
+tests/entrypoints/openai_api/test_serving_speech.py:142: error: Incompatible types in assignment (expression has type "SimpleNamespace", variable has type "EngineClient")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:171: error: Incompatible types in assignment (expression has type "SimpleNamespace", variable has type "EngineClient")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:465: error: Incompatible types in assignment (expression has type "int", target has type "Tensor")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:542: error: Item "SubtitleStream" of "VideoStream | AudioStream | SubtitleStream" has no attribute "format"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:544: error: Item "SubtitleStream" of "VideoStream | AudioStream | SubtitleStream" has no attribute "encode"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:544: error: Argument 1 to "encode" of "VideoStream" has incompatible type "AudioFrame"; expected "VideoFrame | None"  [arg-type]
+tests/entrypoints/openai_api/test_serving_speech.py:545: error: Item "SubtitleStream" of "VideoStream | AudioStream | SubtitleStream" has no attribute "encode"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:584: error: Cannot assign to class variable "max_reference_duration" via instance  [misc]
+tests/entrypoints/openai_api/test_serving_speech.py:584: error: Item "None" of "TTSModelAdapter | None" has no attribute "max_reference_duration"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:585: error: Item "None" of "TTSModelAdapter | None" has no attribute "validate_tts_embedding_dim"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:585: error: Item "function" of "Callable[[int], str | None] | Any" has no attribute "return_value"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:589: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:605: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:615: error: Incompatible default for argument "audio_sample" (default has type "File", argument has type "UploadFile | None")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:616: error: Incompatible default for argument "speaker_embedding" (default has type "Form", argument has type "str | None")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:617: error: Incompatible default for argument "consent" (default has type "Form", argument has type "str")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:618: error: Incompatible default for argument "name" (default has type "Form", argument has type "str")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:619: error: Incompatible default for argument "ref_text" (default has type "Form", argument has type "str | None")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:620: error: Incompatible default for argument "speaker_description" (default has type "Form", argument has type "str | None")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:784: error: "BaseRoute" has no attribute "path"  [attr-defined]
+tests/entrypoints/openai_api/test_serving_speech.py:1025: error: Incompatible types in assignment (expression has type "SimpleNamespace", variable has type "EngineClient")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:1720: error: "Callable[[CreateAudio], AudioResponse]" has no attribute "call_args"  [attr-defined]
+tests/entrypoints/openai_api/test_serving_speech.py:1750: error: Incompatible types in assignment (expression has type "SimpleNamespace", variable has type "OmniDiffusionConfig | None")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:1999: error: "OmniOpenAIServingSpeech" has no attribute "_build_tts_params"  [attr-defined]
+tests/entrypoints/openai_api/test_serving_speech.py:2000: error: "OmniOpenAIServingSpeech" has no attribute "_estimate_prompt_len"  [attr-defined]
+tests/entrypoints/openai_api/test_serving_speech.py:3697: error: Item "None" of "TTSModelAdapter | None" has no attribute "capabilities"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:3698: error: Item "None" of "TTSModelAdapter | None" has no attribute "capabilities"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:3700: error: Item "None" of "TTSModelAdapter | None" has no attribute "capabilities"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:4606: error: Incompatible default for argument "output_chunk" (default has type "Tensor | None", argument has type "Tensor")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:4686: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:4925: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:5339: error: Incompatible types in assignment (expression has type "SimpleNamespace", variable has type "AsyncOmniEngine")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:5352: error: Incompatible types in assignment (expression has type "SimpleNamespace", variable has type "AsyncOmniEngine")  [assignment]
+tests/entrypoints/openai_api/test_serving_speech.py:5798: error: Item "memoryview" of "bytes | memoryview" has no attribute "decode"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:6189: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:6276: error: Item "None" of "type[TTSModelAdapter] | None" has no attribute "stage_keys"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:6625: error: Value of type "list[dict[str, Any]] | None" is not indexable  [index]
+tests/entrypoints/openai_api/test_serving_speech.py:6751: error: Item "None" of "PreTrainedTokenizerBase | None" has no attribute "encode"  [union-attr]
+tests/entrypoints/openai_api/test_serving_speech.py:6801: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:6803: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:6881: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:6882: error: Cannot assign to a method  [method-assign]
+tests/entrypoints/openai_api/test_serving_speech.py:6890: error: "Callable[[OpenAICreateSpeechRequest], str | None]" has no attribute "assert_not_called"  [attr-defined]
+tests/entrypoints/openai_api/test_serving_speech.py:6891: error: "Callable[[OpenAICreateSpeechRequest, list[Any], bool], Coroutine[Any, Any, PreparedRequest]]" has no attribute "assert_not_called"  [attr-defined]
+Found 131 errors in 11 files (checked 20 source files)
+mypy-3.12 OK

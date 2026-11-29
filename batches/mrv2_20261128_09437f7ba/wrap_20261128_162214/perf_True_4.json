@@ -1,0 +1,319 @@
+{
+  "summary": {
+    "mode": "pcm",
+    "concurrency": 4,
+    "failures": 0,
+    "wall": 16.703821463510394,
+    "peak_mib": 12616.0,
+    "rtf": {
+      "mean": 0.43500840424559317,
+      "p50": 0.43151965130847403,
+      "p95": 0.4616515910329626,
+      "p99": 0.47406940250109664
+    },
+    "first_ms": {
+      "mean": 119.88547019427642,
+      "p50": 115.3940400108695,
+      "p95": 141.03618282824755,
+      "p99": 142.0626138150692
+    },
+    "playable_ms": {
+      "mean": 172.16682818252593,
+      "p50": 126.60896126180887,
+      "p95": 335.95976792275906,
+      "p99": 361.0210178978742
+    },
+    "audio_s_per_s": 8.748497082093612,
+    "req_per_s": 1.915729288049696
+  },
+  "rows": [
+    {
+      "utt": "common_voice_en_20451876-common_voice_en_20451880",
+      "seconds": 4.133333333333334,
+      "wall": 1.7378865480422974,
+      "rtf": 0.42045642291345897,
+      "first_ms": 71.70696370303631,
+      "playable_ms": 136.79571077227592,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_19724850-common_voice_en_19724900",
+      "seconds": 3.6,
+      "wall": 1.5721070133149624,
+      "rtf": 0.43669639258748955,
+      "first_ms": 136.88882254064083,
+      "playable_ms": 136.88882254064083,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_590785-common_voice_en_590791",
+      "seconds": 2.933333333333333,
+      "wall": 1.3058070372790098,
+      "rtf": 0.44516148998148064,
+      "first_ms": 135.1489406079054,
+      "playable_ms": 336.9618896394968,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_631730-common_voice_en_631729",
+      "seconds": 3.6,
+      "wall": 1.5704431291669607,
+      "rtf": 0.43623420254637796,
+      "first_ms": 134.33974981307983,
+      "playable_ms": 234.44875702261925,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_603760-common_voice_en_603762",
+      "seconds": 5.466666666666667,
+      "wall": 2.3172503616660833,
+      "rtf": 0.42388726128038107,
+      "first_ms": 113.06395009160042,
+      "playable_ms": 113.06395009160042,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_17389076-common_voice_en_17389120",
+      "seconds": 2.6666666666666665,
+      "wall": 1.1947646737098694,
+      "rtf": 0.448036752641201,
+      "first_ms": 114.11143653094769,
+      "playable_ms": 114.11143653094769,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_20068182-common_voice_en_20068193",
+      "seconds": 10.933333333333334,
+      "wall": 4.646211056038737,
+      "rtf": 0.424958328296226,
+      "first_ms": 113.21347020566463,
+      "playable_ms": 113.21347020566463,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_19727183-common_voice_en_19727187",
+      "seconds": 2.2666666666666666,
+      "wall": 1.03217301517725,
+      "rtf": 0.4553704478723162,
+      "first_ms": 113.07367123663425,
+      "playable_ms": 113.07367123663425,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_19734247-common_voice_en_19734252",
+      "seconds": 6.4,
+      "wall": 2.6553713735193014,
+      "rtf": 0.41490177711239085,
+      "first_ms": 141.89834147691727,
+      "playable_ms": 141.89834147691727,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_20080005-common_voice_en_20080006",
+      "seconds": 6.266666666666667,
+      "wall": 2.60332290828228,
+      "rtf": 0.415423868342917,
+      "first_ms": 140.33078029751778,
+      "playable_ms": 292.0751478523016,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_20535791-common_voice_en_20535795",
+      "seconds": 4.4,
+      "wall": 1.8590659443289042,
+      "rtf": 0.42251498734747817,
+      "first_ms": 112.53252997994423,
+      "playable_ms": 112.53252997994423,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_209233-common_voice_en_209236",
+      "seconds": 4.133333333333334,
+      "wall": 1.7991730384528637,
+      "rtf": 0.4352837996256928,
+      "first_ms": 113.58166672289371,
+      "playable_ms": 335.1398501545191,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_19717736-common_voice_en_19717739",
+      "seconds": 2.2666666666666666,
+      "wall": 1.0615832433104515,
+      "rtf": 0.46834554851931687,
+      "first_ms": 122.42651544511318,
+      "playable_ms": 122.42651544511318,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_25626822-common_voice_en_25626825",
+      "seconds": 5.466666666666667,
+      "wall": 2.3572593089193106,
+      "rtf": 0.4312059711437763,
+      "first_ms": 121.65793776512146,
+      "playable_ms": 121.65793776512146,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_21538043-common_voice_en_21538044",
+      "seconds": 2.0,
+      "wall": 0.9532819781452417,
+      "rtf": 0.47664098907262087,
+      "first_ms": 111.54621094465256,
+      "playable_ms": 265.60693234205246,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_22728555-common_voice_en_22728554",
+      "seconds": 3.3333333333333335,
+      "wall": 1.520582389086485,
+      "rtf": 0.45617471672594545,
+      "first_ms": 113.23321238160133,
+      "playable_ms": 322.263540700078,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_23589975-common_voice_en_23589976",
+      "seconds": 6.533333333333333,
+      "wall": 2.7790536545217037,
+      "rtf": 0.42536535528393427,
+      "first_ms": 142.13641732931137,
+      "playable_ms": 142.13641732931137,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_30757408-common_voice_en_30757409",
+      "seconds": 4.133333333333334,
+      "wall": 1.8258597757667303,
+      "rtf": 0.4417402683306605,
+      "first_ms": 140.08563570678234,
+      "playable_ms": 140.08563570678234,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_21106663-common_voice_en_21106664",
+      "seconds": 5.2,
+      "wall": 2.223591573536396,
+      "rtf": 0.4276137641416146,
+      "first_ms": 114.16708678007126,
+      "playable_ms": 216.5509294718504,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_19961449-common_voice_en_19961451",
+      "seconds": 5.066666666666666,
+      "wall": 2.1729508731514215,
+      "rtf": 0.4288718828588332,
+      "first_ms": 114.12636935710907,
+      "playable_ms": 114.12636935710907,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_17851231-common_voice_en_17851248",
+      "seconds": 3.3333333333333335,
+      "wall": 1.5022660288959742,
+      "rtf": 0.4506798086687922,
+      "first_ms": 116.07234552502632,
+      "playable_ms": 116.07234552502632,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_20812017-common_voice_en_20812019",
+      "seconds": 6.0,
+      "wall": 2.557691091671586,
+      "rtf": 0.426281848611931,
+      "first_ms": 116.00272543728352,
+      "playable_ms": 116.00272543728352,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_24523505-common_voice_en_24523506",
+      "seconds": 3.466666666666667,
+      "wall": 1.5468598641455173,
+      "rtf": 0.4462095761958223,
+      "first_ms": 114.383639767766,
+      "playable_ms": 114.383639767766,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_597578-common_voice_en_597577",
+      "seconds": 2.8,
+      "wall": 1.2682090550661087,
+      "rtf": 0.4529318053807531,
+      "first_ms": 114.65337127447128,
+      "playable_ms": 114.65337127447128,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_18200641-common_voice_en_18200790",
+      "seconds": 4.666666666666667,
+      "wall": 2.008812077343464,
+      "rtf": 0.43045973085931366,
+      "first_ms": 115.54191447794437,
+      "playable_ms": 115.54191447794437,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_21619912-common_voice_en_21634642",
+      "seconds": 4.933333333333334,
+      "wall": 2.1334605626761913,
+      "rtf": 0.4324582221640928,
+      "first_ms": 114.25739713013172,
+      "playable_ms": 114.25739713013172,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_20617-common_voice_en_20619",
+      "seconds": 5.6,
+      "wall": 2.397783787921071,
+      "rtf": 0.428175676414477,
+      "first_ms": 114.87636528909206,
+      "playable_ms": 325.50764828920364,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_699384-common_voice_en_699385",
+      "seconds": 4.933333333333334,
+      "wall": 2.1380319856107235,
+      "rtf": 0.4333848619481196,
+      "first_ms": 133.0583654344082,
+      "playable_ms": 133.0583654344082,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_30735432-common_voice_en_30735433",
+      "seconds": 5.466666666666667,
+      "wall": 2.3534672260284424,
+      "rtf": 0.43051229744422725,
+      "first_ms": 130.79140707850456,
+      "playable_ms": 130.79140707850456,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_678682-common_voice_en_678684",
+      "seconds": 4.933333333333334,
+      "wall": 2.1078980024904013,
+      "rtf": 0.4272766221264327,
+      "first_ms": 116.31974019110203,
+      "playable_ms": 116.31974019110203,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_18699078-common_voice_en_18699081",
+      "seconds": 4.0,
+      "wall": 1.7273333258926868,
+      "rtf": 0.4318333314731717,
+      "first_ms": 115.86190015077591,
+      "playable_ms": 115.86190015077591,
+      "truncated": null
+    },
+    {
+      "utt": "common_voice_en_19608801-common_voice_en_19608806",
+      "seconds": 5.2,
+      "wall": 2.054940825328231,
+      "rtf": 0.3951809279477367,
+      "first_ms": 115.24616554379463,
+      "playable_ms": 371.83019146323204,
+      "truncated": null
+    }
+  ]
+}

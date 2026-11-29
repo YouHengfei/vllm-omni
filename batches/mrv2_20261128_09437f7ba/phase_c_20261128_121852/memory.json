@@ -1,0 +1,58 @@
+{
+  "gpu_index": 2,
+  "method": "process-tree NVML (nvmlDeviceGetComputeRunningProcesses) sampled every 50 ms; only PIDs in the vllm serve process tree are summed; foreign processes excluded. One warmup batch, then the workload. Same method as the PR1 offline memory table.",
+  "phases": {
+    "startup": {
+      "peak_mib": 12600.0,
+      "mean_mib": 1162.8,
+      "n_samples": 1244
+    },
+    "post_startup_idle_10s": {
+      "peak_mib": 12600.0,
+      "mean_mib": 12600.0,
+      "n_samples": 78
+    },
+    "warmup": {
+      "peak_mib": 12600.0,
+      "mean_mib": 12600.0,
+      "n_samples": 19
+    },
+    "b1_serial": {
+      "peak_mib": 12608.0,
+      "mean_mib": 12607.3,
+      "n_samples": 1384
+    },
+    "b4_concurrent": {
+      "peak_mib": 12616.0,
+      "mean_mib": 12614.6,
+      "n_samples": 411
+    },
+    "long4_concurrent": {
+      "peak_mib": 12616.0,
+      "mean_mib": 12616.0,
+      "n_samples": 855
+    },
+    "post_shutdown_5s": {
+      "peak_mib": 0.0,
+      "mean_mib": 0.0,
+      "n_samples": 37
+    }
+  },
+  "phase_wall_s": {
+    "startup": 160.1,
+    "post_startup_idle_10s": 10.0,
+    "warmup": 2.5,
+    "b1_serial": 174.0,
+    "b4_concurrent": 53.2,
+    "long4_concurrent": 109.4,
+    "post_shutdown_5s": 5.0
+  },
+  "notes": {
+    "long4": "4 concurrent ~2-minute outputs, max_new_tokens=2048"
+  },
+  "workloads": {
+    "b1_serial": "100 serial EN-subset requests, max_new_tokens=2048, with reference",
+    "b4_concurrent": "100 requests, 4 at a time, max_new_tokens=2048, with reference",
+    "long4_concurrent": "4 concurrent ~2-minute outputs, max_new_tokens=2048"
+  }
+}
